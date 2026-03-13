@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, "Segoe UI", Roboto, "Microsoft Yahei", sans-serif; background: #e6f7ff; margin: 0; padding: 20px; display:flex; flex-direction:column; align-items:center; }
+.ui { width: 900px; display:flex; justify-content:space-between; align-items:center; margin-bottom:8px }
+.info { display:flex; gap:18px; font-size:18px }
+.controls { display:flex; gap:12px; align-items:center }
+.hint { color:#555 }
+canvas { background: linear-gradient(#a0d8ff 0%, #8ed0ff 50%, #57b0ff 100%); border-radius:8px; box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+
+.overlay { position: absolute; left:0; top:0 }
+
+button { padding:6px 10px; border-radius:6px; border: none; background: #0b84ff; color: #fff; cursor:pointer }
